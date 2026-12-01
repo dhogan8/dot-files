@@ -45,8 +45,9 @@ dashboard:
   worktree_columns: [number, project, worktree, git, pr, mux, agent]
   close_on_jump: false
 
-# Lifecycle hooks — set these per-repo in .workmux.yaml, not globally:
-# post_create:   # runs in a new worktree before its window opens (blocks)
-#   - mise install
+# dev-website installs node_modules and makes the secret files itself.
+post_create:
+  - mise trust
+
 # pre_merge:     # runs before `workmux merge`; non-zero exit aborts
 #   - npm test
