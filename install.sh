@@ -37,6 +37,10 @@ WORKMUX="$HOME/.config/workmux"
 mkdir -p "$WORKMUX"
 ln -sf $PREFIX/workmux/config.yaml "$WORKMUX/config.yaml"
 
+CLAUDE_DIR="$HOME/.claude"
+mkdir -p "$CLAUDE_DIR"
+ln -sf "$PREFIX/claude/CLAUDE.md" "$CLAUDE_DIR/CLAUDE.md"
+
 mkdir -p "$HOME/local/bin"
 
 mkdir -p "$HOME/.local/bin"
