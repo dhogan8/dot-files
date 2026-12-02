@@ -159,4 +159,5 @@ tmux source ~/.tmux.conf
 
 tmux kill-session -t CI
 
+{ set +x; } 2>/dev/null
 echo "🏁 INSTALLER FINISHED"
