@@ -38,8 +38,10 @@ mkdir -p "$WORKMUX"
 ln -sf $PREFIX/workmux/config.yaml "$WORKMUX/config.yaml"
 
 CLAUDE_DIR="$HOME/.claude"
-mkdir -p "$CLAUDE_DIR"
+mkdir -p "$CLAUDE_DIR/skills"
 ln -sf "$PREFIX/claude/CLAUDE.md" "$CLAUDE_DIR/CLAUDE.md"
+# -n replaces an old link to a directory instead of linking inside it.
+ln -sfn "$PREFIX/claude/skills/fold" "$CLAUDE_DIR/skills/fold"
 
 mkdir -p "$HOME/local/bin"
 
