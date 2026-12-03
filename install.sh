@@ -42,6 +42,7 @@ mkdir -p "$CLAUDE_DIR/skills"
 ln -sf "$PREFIX/claude/CLAUDE.md" "$CLAUDE_DIR/CLAUDE.md"
 # -n replaces an old link to a directory instead of linking inside it.
 ln -sfn "$PREFIX/claude/skills/fold" "$CLAUDE_DIR/skills/fold"
+ln -sfn "$PREFIX/claude/skills/daily-update" "$CLAUDE_DIR/skills/daily-update"
 
 mkdir -p "$HOME/local/bin"
 
